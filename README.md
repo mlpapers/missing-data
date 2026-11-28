@@ -15,6 +15,7 @@
 - **MNAR sensitivity analysis** - Delta-adjusted imputation shifts conditional distributions away from MAR through user-specified sensitivity parameters. Vary plausible departures; the observed data alone do not identify those shifts. [docs](<https://amices.org/mice/reference/mice.impute.mnar.html>).
 - **Graphical missing-data recovery** - Uses graphs to express missingness assumptions and derive recoverability and testability conditions, including some MNAR cases. Recovery depends on the graph and target quantity. [Mohan and Pearl 2021](<https://arxiv.org/abs/1801.03583> "Graphical Models for Processing Missing Data; Journal of the American Statistical Association").
 - **Completion-invariant missingness** - Imputing from the true full model preserves the full-data distribution. This condition is weaker than MAR and yields a MAR counterpart with the same observed and full-data laws, preserving inference for identified targets. [Morikawa et al. 2026](<https://arxiv.org/abs/2611.16278v1> "On Ignorability Beyond Missing at Random: Completion-Invariant Missingness for Nonmonotone Missing Data; arXiv").
+- **Context-specific causal irrelevance** - Allows causal edges to stop operating when values are missing. Under faithfulness, MAR holds exactly when no MAR-violating paths remain. Fully observed auxiliaries can break MAR; adding income attenuates estimates in the Stockholm analysis. [Mathur et al. 2026](<https://arxiv.org/abs/2611.22022v1> "A mechanistic characterization of missingness at random; arXiv").
 
 ## Deletion and Simple Imputation
 
