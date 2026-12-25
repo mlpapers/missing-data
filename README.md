@@ -1,5 +1,7 @@
 # Missing Data and Imputation
 
+Why a measurement is absent matters both for estimating a population quantity and for predicting an outcome. The studies below distinguish assumptions about missingness, methods for filling gaps and models that use the pattern of missing values itself.
+
 ## Overviews
 
 - **Missing Data: Our View of the State of the Art** - Reviews missingness assumptions, likelihood inference, and multiple imputation. Pigott (2001) compares these with deletion and single-value methods. [Schafer and Graham 2002](<https://stat.ethz.ch/education/semesters/ss2013/ams/paper/missing_data_1.pdf> "Missing data: Our view of the state of the art.; Psychological Methods"), [Pigott 2001](<https://doi.org/10.1076/edre.7.4.353.8937> "A Review of Methods for Missing Data; Educational Research and Evaluation").
